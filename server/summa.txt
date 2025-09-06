@@ -1,0 +1,11 @@
+username:jaasir613
+password:CoRUIcVR5CPVUd3Z
+
+
+url:mongodb+srv://jaasir613:<db_password>@cluster0.qmiik.mongodb.net/
+
+
+RAZORPAY_KEY_ID="rzp_test_yCdJquTC72715J" --- summa id 
+RAZORPAY_KEY_SECRET="Kuc0iVr70zhj2f7w5n6Qfn9U" --summa id
+
+

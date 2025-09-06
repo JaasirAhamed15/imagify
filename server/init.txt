@@ -1,0 +1,6 @@
+npm init
+npm i express cors dotenv nodemon form-data jsonwebtoken mongoose axios bcrypt razorpay 
+
+
+
+run comment : npm run start or npm run server
